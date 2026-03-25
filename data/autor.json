@@ -1,0 +1,15 @@
+[
+    {
+        "ime": "Miloš",
+        "prezime": "Dešić",
+        "indeks": {
+            "broj": 243,
+            "godina": 23
+        },
+        "slika": {
+            "src": "img/bg-img/autor.jpg",
+            "alt": "Autor - Miloš Dešić"
+        },
+        "opis": "My name is Miloš Dešić (243/23). I'm web developer that's currently studying at ICT College and constantly improving his skills so my overview will always be updated. So far I've only had a few projects. I'm skilled in HTML, CSS, BOOTSTRAP and SASS. I work with passion and I'm always trying to make a friendly relationship with my clients because that way we can all work more efficiently and make faster and flawless results! If you're interested, feel free to contact me."
+    }
+]
